@@ -1,0 +1,10 @@
+pandas
+transformers
+torch
+python-dotenv
+datasets
+peft
+trl
+accelerate
+bitsandbytes
+huggingface_hub
